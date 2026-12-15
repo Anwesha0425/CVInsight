@@ -16,32 +16,30 @@ venv/
 env/
 ENV/
 
-# Testing
+# Testing & linters
 .pytest_cache/
 .coverage
 htmlcov/
 .mypy_cache/
 .ruff_cache/
 
-# Project-specific runtime files
+# Project runtime files
 uploads/*
 !uploads/.gitkeep
+vector_index/
 *.db
-cvinsight.log
 *.log
 
-# IDEs
+# Personal study notes (keep local only)
+CVInsight_Interview_Guide.txt
+
+# IDEs & OS
 .idea/
 .vscode/
 *.swp
 *.swo
-
-# OS
 .DS_Store
 Thumbs.db
 
-# Docker
-.dockerignore
-
-# Eval outputs (keep benchmark data, ignore generated results)
-evals/eval_results.json
+# Generated evaluation snapshots (datasets stay tracked)
+evals/*results*.json

@@ -1,47 +1,95 @@
-"""LangChain tool definitions for the CVInsight Recruiter Agent."""
+"""LangChain tool definitions with strict per-recruiter tenant isolation and path containment."""
 from __future__ import annotations
 
+import contextvars
 import json
 import logging
 import os
-from typing import List
+from typing import List, Optional
 
 from langchain_core.tools import tool
-from langchain_core.documents import Document
 
 logger = logging.getLogger(__name__)
+
+_ALLOWED_EXTENSIONS = (".pdf", ".docx", ".txt")
+
+# Thread/task-local recruiter tenant scope set during run_recruiter_agent()
+_active_recruiter_id: contextvars.ContextVar[Optional[int]] = contextvars.ContextVar(
+    "cvinsight_active_recruiter_id", default=None
+)
+
+
+def set_active_recruiter_id(recruiter_id: Optional[int]) -> contextvars.Token:
+    return _active_recruiter_id.set(recruiter_id)
+
+
+def reset_active_recruiter_id(token: contextvars.Token) -> None:
+    _active_recruiter_id.reset(token)
+
+
+def get_active_recruiter_id() -> Optional[int]:
+    return _active_recruiter_id.get()
+
+
+def _is_allowed_document_path(file_path: str, recruiter_id: Optional[int] = None) -> bool:
+    """
+    Strict path-traversal & tenant-isolation check:
+      1. Only allow .pdf, .docx, .txt files (no hidden dotfiles).
+      2. Resolve symlinks via os.path.realpath() and reject any path outside
+         examples/ or the active recruiter's uploads directory.
+    """
+    if not file_path or not file_path.lower().endswith(_ALLOWED_EXTENSIONS):
+        return False
+
+    basename = os.path.basename(file_path)
+    if not basename or basename.startswith("."):
+        return False
+
+    from app.config import settings
+
+    resolved_target = os.path.realpath(file_path)
+    allowed_roots = [os.path.realpath("examples")]
+    if recruiter_id is not None:
+        allowed_roots.append(os.path.realpath(os.path.join(settings.upload_folder, f"recruiter_{recruiter_id}")))
+    else:
+        allowed_roots.append(os.path.realpath(settings.upload_folder))
+
+    for resolved_root in allowed_roots:
+        try:
+            if os.path.commonpath([resolved_root, resolved_target]) == resolved_root:
+                return True
+        except ValueError:
+            continue
+    return False
 
 
 @tool
 def search_candidates_vector_db(query: str, top_k: int = 3) -> str:
     """
-    Search candidate resumes in the FAISS vector database using semantic similarity.
-    Use for high-level qualifications, domain expertise, project experience, or complex JDs.
+    Search candidate resumes belonging to the signed-in recruiter using hybrid
+    section-split FAISS semantic similarity + BM25 keyword search.
 
     Args:
         query: The semantic search query or job description snippet.
         top_k: Number of top matches to retrieve (default 3).
     """
-    from app.database.repository import get_all_candidates
-    from app.services.embedding_service import get_embeddings
-    from langchain_community.vectorstores import FAISS
+    recruiter_id = get_active_recruiter_id()
+    if recruiter_id is None:
+        return "Authentication error: recruiter session scope is missing."
 
-    candidates = get_all_candidates()
+    from app.repository import get_all_candidates
+    from app.services.retrieval_service import search_candidates
+
+    candidates = get_all_candidates(recruiter_id)
     if not candidates:
-        return "No candidates found in the database. Please upload resumes first."
+        return "No candidates found in your workspace. Please upload resumes first."
 
     try:
-        documents = [
-            Document(
-                page_content=f"Candidate: {c['filename']}\nSkills: {c.get('extracted_skills', '[]')}\n\n{c['content']}",
-                metadata={"filename": c["filename"]},
-            )
-            for c in candidates
-        ]
-        embeddings = get_embeddings()
-        vectorstore = FAISS.from_documents(documents, embeddings)
-        docs = vectorstore.as_retriever(search_kwargs={"k": min(int(top_k), len(candidates))}).invoke(query)
-        return "\n".join(f"--- Result {i+1} ---\n{doc.page_content[:600]}...\n" for i, doc in enumerate(docs))
+        docs = search_candidates(query, candidates, top_k=max(1, int(top_k)), recruiter_id=recruiter_id)
+        return "\n".join(
+            f"--- Result {i + 1} [section={doc.metadata.get('section', 'general')}] ---\n{doc.page_content[:600]}...\n"
+            for i, doc in enumerate(docs)
+        )
     except Exception as exc:
         logger.error("Vector search error: %s", exc)
         return f"Error executing vector search: {exc}"
@@ -51,15 +99,23 @@ def search_candidates_vector_db(query: str, top_k: int = 3) -> str:
 def parse_candidate_document(file_path: str) -> str:
     """
     Parse and extract raw text from a candidate resume (PDF, DOCX, or TXT).
-    Use when the recruiter provides a local file path.
+    Only files inside examples/ or the recruiter's upload folder are permitted.
 
     Args:
-        file_path: Absolute or relative path to the resume file.
+        file_path: Path to the resume file inside an allowed resume directory.
     """
     from app.services.document_parser import extract_text
 
+    recruiter_id = get_active_recruiter_id()
+    if not _is_allowed_document_path(file_path, recruiter_id=recruiter_id):
+        return (
+            "Access denied: file path must have a supported extension (.pdf, .docx, .txt) "
+            "and reside strictly inside an allowed resume directory."
+        )
+
     if not os.path.exists(file_path):
         return f"File not found: {file_path}"
+
     try:
         text = extract_text(file_path)
         if not text:
@@ -73,17 +129,21 @@ def parse_candidate_document(file_path: str) -> str:
 @tool
 def filter_candidates_by_skill(skill_name: str) -> str:
     """
-    Filter candidates by exact skill metadata tag stored in SQLite.
+    Filter the signed-in recruiter's candidates by exact skill metadata tag stored in SQLite.
     Use for specific skill lookups: 'python', 'docker', 'kubernetes', 'aws', etc.
 
     Args:
         skill_name: The skill to filter by.
     """
-    from app.database.repository import get_all_candidates
+    recruiter_id = get_active_recruiter_id()
+    if recruiter_id is None:
+        return "Authentication error: recruiter session scope is missing."
 
-    candidates = get_all_candidates()
+    from app.repository import get_all_candidates
+
+    candidates = get_all_candidates(recruiter_id)
     if not candidates:
-        return "No candidates found in the database."
+        return "No candidates found in your workspace."
 
     target = skill_name.strip().lower()
     matched = []

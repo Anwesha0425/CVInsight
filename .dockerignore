@@ -1,8 +1,14 @@
 .git
 .gitignore
+.github
 __pycache__
+.pytest_cache
 candidates.db
 uploads/
+vector_index/
+tests/
+evals/*results*.json
+CVInsight_Interview_Guide.txt
 .env
 Dockerfile
 .dockerignore

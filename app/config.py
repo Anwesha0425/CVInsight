@@ -1,30 +1,34 @@
-"""Centralised application settings — driven entirely by environment variables / .env."""
+"""Centralised application settings — driven by environment variables / .env."""
 from __future__ import annotations
 
-try:
-    from pydantic_settings import BaseSettings, SettingsConfigDict
-except ImportError:  # pydantic v1 fallback
-    from pydantic import BaseSettings  # type: ignore
-    SettingsConfigDict = None  # type: ignore
+import secrets
+from pydantic import Field
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    # --- LLM ---
+    # --- Security & Sessions ---
+    secret_key: str = Field(default_factory=lambda: secrets.token_hex(32))
+
+    # --- LLM & Embeddings (active GA Gemini API models) ---
     gemini_api_key: str = ""
     google_api_key: str = ""
-    model_name: str = "gemini-1.5-flash"
-
-    # --- Embeddings ---
-    embedding_model: str = "models/embedding-001"
+    model_name: str = "gemini-3.8-flash"
+    embedding_model: str = "gemini-embedding-001"
     st_model_name: str = "all-MiniLM-L6-v2"
 
-    # --- Retrieval ---
+    # --- Retrieval & Hybrid Search ---
+    vector_index_dir: str = "vector_index/"
     top_candidates: int = 5
     llm_analyze_top_n: int = 3
+    hybrid_rrf_k: int = 60
+    section_max_chars: int = 800
+    section_overlap_chars: int = 120
 
-    # --- Storage ---
+    # --- Storage & Path Hardening ---
     upload_folder: str = "uploads/"
     db_path: str = "candidates.db"
+    allowed_parse_dirs: tuple[str, ...] = ("examples", "uploads")
 
     # --- Observability: LangSmith ---
     langchain_tracing_v2: bool = False
@@ -36,19 +40,12 @@ class Settings(BaseSettings):
     langfuse_secret_key: str = ""
     langfuse_host: str = "https://cloud.langfuse.com"
 
-    if SettingsConfigDict is not None:
-        model_config = SettingsConfigDict(
-            env_file=".env",
-            env_file_encoding="utf-8",
-            case_sensitive=False,
-            extra="ignore",
-        )
-    else:
-        class Config:
-            env_file = ".env"
-            env_file_encoding = "utf-8"
-            case_sensitive = False
-            extra = "ignore"
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_file_encoding="utf-8",
+        case_sensitive=False,
+        extra="ignore",
+    )
 
 
 settings = Settings()

@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "bench_001",
+    "candidate_id": "cand_b001",
+    "candidate_name": "Candidate 001 - Python Backend (celery)",
+    "domain": "Python Backend",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nPython Backend Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, fastapi, postgresql services and agile sprint deliverables.\n\nProjects\n- Signature Build (celery): Directly orchestrated Celery distributed task queues with Redis broker for invoice jobs.\n\nTechnical Skills\npython, fastapi, postgresql, redis, docker, celery, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Python Backend specialist experienced in python, fastapi, postgresql, redis who has hands-on delivery specifically with celery (orchestrated Celery distributed task queues with Redis ). Required bonus experience: kubernetes, terraform, kafka.",
+    "expected_top_matches": [
+      "cand_b001"
+    ],
+    "expected_missing_skills": [
+      "kubernetes",
+      "terraform",
+      "kafka"
+    ]
+  },
+  {
+    "id": "bench_002",
+    "candidate_id": "cand_b002",
+    "candidate_name": "Candidate 002 - Python Backend (postgresql)",
+    "domain": "Python Backend",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nPython Backend Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, fastapi, postgresql services and agile sprint deliverables.\n\nProjects\n- Signature Build (postgresql): Directly tuned PostgreSQL table partitioning and PgBouncer pooling for ledgers.\n\nTechnical Skills\npython, fastapi, postgresql, redis, docker, postgresql, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Python Backend specialist experienced in python, fastapi, postgresql, redis who has hands-on delivery specifically with postgresql (tuned PostgreSQL table partitioning and PgBouncer pooli). Required bonus experience: kubernetes, terraform, kafka.",
+    "expected_top_matches": [
+      "cand_b002"
+    ],
+    "expected_missing_skills": [
+      "kubernetes",
+      "terraform",
+      "kafka"
+    ]
+  },
+  {
+    "id": "bench_003",
+    "candidate_id": "cand_b003",
+    "candidate_name": "Candidate 003 - Python Backend (fastapi)",
+    "domain": "Python Backend",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nPython Backend Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, fastapi, postgresql services and agile sprint deliverables.\n\nProjects\n- Signature Build (fastapi): Directly built 4 async billing microservices in FastAPI handling 30k RPM.\n\nTechnical Skills\npython, fastapi, postgresql, redis, docker, fastapi, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Python Backend specialist experienced in python, fastapi, postgresql, redis who has hands-on delivery specifically with fastapi (built 4 async billing microservices in FastAPI handling). Required bonus experience: kubernetes, terraform, kafka.",
+    "expected_top_matches": [
+      "cand_b003"
+    ],
+    "expected_missing_skills": [
+      "kubernetes",
+      "terraform",
+      "kafka"
+    ]
+  },
+  {
+    "id": "bench_004",
+    "candidate_id": "cand_b004",
+    "candidate_name": "Candidate 004 - Python Backend (docker)",
+    "domain": "Python Backend",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nPython Backend Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, fastapi, postgresql services and agile sprint deliverables.\n\nProjects\n- Signature Build (docker): Directly authored multi-stage Docker container builds and Compose environments.\n\nTechnical Skills\npython, fastapi, postgresql, redis, docker, docker, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Python Backend specialist experienced in python, fastapi, postgresql, redis who has hands-on delivery specifically with docker (authored multi-stage Docker container builds and Compos). Required bonus experience: kubernetes, terraform, kafka.",
+    "expected_top_matches": [
+      "cand_b004"
+    ],
+    "expected_missing_skills": [
+      "kubernetes",
+      "terraform",
+      "kafka"
+    ]
+  },
+  {
+    "id": "bench_005",
+    "candidate_id": "cand_b005",
+    "candidate_name": "Candidate 005 - Python Backend (django)",
+    "domain": "Python Backend",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nPython Backend Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, fastapi, postgresql services and agile sprint deliverables.\n\nProjects\n- Signature Build (django): Directly migrated legacy Django ORM endpoints to high-throughput async APIs.\n\nTechnical Skills\npython, fastapi, postgresql, redis, docker, django, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Python Backend specialist experienced in python, fastapi, postgresql, redis who has hands-on delivery specifically with django (migrated legacy Django ORM endpoints to high-throughput). Required bonus experience: kubernetes, terraform, kafka.",
+    "expected_top_matches": [
+      "cand_b005"
+    ],
+    "expected_missing_skills": [
+      "kubernetes",
+      "terraform",
+      "kafka"
+    ]
+  },
+  {
+    "id": "bench_006",
+    "candidate_id": "cand_b006",
+    "candidate_name": "Candidate 006 - Python Backend (graphql)",
+    "domain": "Python Backend",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nPython Backend Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, fastapi, postgresql services and agile sprint deliverables.\n\nProjects\n- Signature Build (graphql): Directly designed federated Strawberry GraphQL schemas over Python backends.\n\nTechnical Skills\npython, fastapi, postgresql, redis, docker, graphql, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Python Backend specialist experienced in python, fastapi, postgresql, redis who has hands-on delivery specifically with graphql (designed federated Strawberry GraphQL schemas over Pyth). Required bonus experience: kubernetes, terraform, kafka.",
+    "expected_top_matches": [
+      "cand_b006"
+    ],
+    "expected_missing_skills": [
+      "kubernetes",
+      "terraform",
+      "kafka"
+    ]
+  },
+  {
+    "id": "bench_007",
+    "candidate_id": "cand_b007",
+    "candidate_name": "Candidate 007 - Python Backend (pytest)",
+    "domain": "Python Backend",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nPython Backend Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, fastapi, postgresql services and agile sprint deliverables.\n\nProjects\n- Signature Build (pytest): Directly authored 350 PyTest integration specs testing idempotent retries.\n\nTechnical Skills\npython, fastapi, postgresql, redis, docker, pytest, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Python Backend specialist experienced in python, fastapi, postgresql, redis who has hands-on delivery specifically with pytest (authored 350 PyTest integration specs testing idempoten). Required bonus experience: kubernetes, terraform, kafka.",
+    "expected_top_matches": [
+      "cand_b007"
+    ],
+    "expected_missing_skills": [
+      "kubernetes",
+      "terraform",
+      "kafka"
+    ]
+  },
+  {
+    "id": "bench_008",
+    "candidate_id": "cand_b008",
+    "candidate_name": "Candidate 008 - Python Backend (flask)",
+    "domain": "Python Backend",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nPython Backend Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, fastapi, postgresql services and agile sprint deliverables.\n\nProjects\n- Signature Build (flask): Directly built 4 APIs for a college portal using Flask and SQLite migrations.\n\nTechnical Skills\npython, fastapi, postgresql, redis, docker, flask, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Python Backend specialist experienced in python, fastapi, postgresql, redis who has hands-on delivery specifically with flask (built 4 APIs for a college portal using Flask and SQLit). Required bonus experience: kubernetes, terraform, kafka.",
+    "expected_top_matches": [
+      "cand_b008"
+    ],
+    "expected_missing_skills": [
+      "kubernetes",
+      "terraform",
+      "kafka"
+    ]
+  },
+  {
+    "id": "bench_009",
+    "candidate_id": "cand_b009",
+    "candidate_name": "Candidate 009 - Python Backend (grpc)",
+    "domain": "Python Backend",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nPython Backend Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, fastapi, postgresql services and agile sprint deliverables.\n\nProjects\n- Signature Build (grpc): Directly implemented internal Protobuf gRPC microservices using Python asyncio.\n\nTechnical Skills\npython, fastapi, postgresql, redis, docker, grpc, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Python Backend specialist experienced in python, fastapi, postgresql, redis who has hands-on delivery specifically with grpc (implemented internal Protobuf gRPC microservices using ). Required bonus experience: kubernetes, terraform, kafka.",
+    "expected_top_matches": [
+      "cand_b009"
+    ],
+    "expected_missing_skills": [
+      "kubernetes",
+      "terraform",
+      "kafka"
+    ]
+  },
+  {
+    "id": "bench_010",
+    "candidate_id": "cand_b010",
+    "candidate_name": "Candidate 010 - Python Backend (sqlalchemy)",
+    "domain": "Python Backend",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nPython Backend Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, fastapi, postgresql services and agile sprint deliverables.\n\nProjects\n- Signature Build (sqlalchemy): Directly refactored SQLAlchemy async queries cutting P99 API latency by 42%.\n\nTechnical Skills\npython, fastapi, postgresql, redis, docker, sqlalchemy, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Python Backend specialist experienced in python, fastapi, postgresql, redis who has hands-on delivery specifically with sqlalchemy (refactored SQLAlchemy async queries cutting P99 API lat). Required bonus experience: kubernetes, terraform, kafka.",
+    "expected_top_matches": [
+      "cand_b010"
+    ],
+    "expected_missing_skills": [
+      "kubernetes",
+      "terraform",
+      "kafka"
+    ]
+  },
+  {
+    "id": "bench_011",
+    "candidate_id": "cand_b011",
+    "candidate_name": "Candidate 011 - Frontend UI (next.js)",
+    "domain": "Frontend UI",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nFrontend UI Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core react, typescript, next.js services and agile sprint deliverables.\n\nProjects\n- Signature Build (next.js): Directly architected server-rendered Next.js storefronts lifting Core Web Vitals.\n\nTechnical Skills\nreact, typescript, next.js, tailwind, graphql, next.js, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Frontend UI specialist experienced in react, typescript, next.js, tailwind who has hands-on delivery specifically with next.js (architected server-rendered Next.js storefronts lifting). Required bonus experience: react native, svelte, webpack.",
+    "expected_top_matches": [
+      "cand_b011"
+    ],
+    "expected_missing_skills": [
+      "react native",
+      "svelte",
+      "webpack"
+    ]
+  },
+  {
+    "id": "bench_012",
+    "candidate_id": "cand_b012",
+    "candidate_name": "Candidate 012 - Frontend UI (react)",
+    "domain": "Frontend UI",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nFrontend UI Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core react, typescript, next.js services and agile sprint deliverables.\n\nProjects\n- Signature Build (react): Directly built reusable React component libraries with TypeScript strict mode.\n\nTechnical Skills\nreact, typescript, next.js, tailwind, graphql, react, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Frontend UI specialist experienced in react, typescript, next.js, tailwind who has hands-on delivery specifically with react (built reusable React component libraries with TypeScrip). Required bonus experience: react native, svelte, webpack.",
+    "expected_top_matches": [
+      "cand_b012"
+    ],
+    "expected_missing_skills": [
+      "react native",
+      "svelte",
+      "webpack"
+    ]
+  },
+  {
+    "id": "bench_013",
+    "candidate_id": "cand_b013",
+    "candidate_name": "Candidate 013 - Frontend UI (tailwind)",
+    "domain": "Frontend UI",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nFrontend UI Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core react, typescript, next.js services and agile sprint deliverables.\n\nProjects\n- Signature Build (tailwind): Directly standardized Tailwind CSS design tokens across 40 dashboard views.\n\nTechnical Skills\nreact, typescript, next.js, tailwind, graphql, tailwind, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Frontend UI specialist experienced in react, typescript, next.js, tailwind who has hands-on delivery specifically with tailwind (standardized Tailwind CSS design tokens across 40 dashb). Required bonus experience: react native, svelte, webpack.",
+    "expected_top_matches": [
+      "cand_b013"
+    ],
+    "expected_missing_skills": [
+      "react native",
+      "svelte",
+      "webpack"
+    ]
+  },
+  {
+    "id": "bench_014",
+    "candidate_id": "cand_b014",
+    "candidate_name": "Candidate 014 - Frontend UI (typescript)",
+    "domain": "Frontend UI",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nFrontend UI Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core react, typescript, next.js services and agile sprint deliverables.\n\nProjects\n- Signature Build (typescript): Directly migrated 80k lines of legacy JavaScript into strict TypeScript.\n\nTechnical Skills\nreact, typescript, next.js, tailwind, graphql, typescript, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Frontend UI specialist experienced in react, typescript, next.js, tailwind who has hands-on delivery specifically with typescript (migrated 80k lines of legacy JavaScript into strict Typ). Required bonus experience: react native, svelte, webpack.",
+    "expected_top_matches": [
+      "cand_b014"
+    ],
+    "expected_missing_skills": [
+      "react native",
+      "svelte",
+      "webpack"
+    ]
+  },
+  {
+    "id": "bench_015",
+    "candidate_id": "cand_b015",
+    "candidate_name": "Candidate 015 - Frontend UI (graphql)",
+    "domain": "Frontend UI",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nFrontend UI Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core react, typescript, next.js services and agile sprint deliverables.\n\nProjects\n- Signature Build (graphql): Directly implemented Apollo GraphQL normalized caching for streaming dashboards.\n\nTechnical Skills\nreact, typescript, next.js, tailwind, graphql, graphql, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Frontend UI specialist experienced in react, typescript, next.js, tailwind who has hands-on delivery specifically with graphql (implemented Apollo GraphQL normalized caching for strea). Required bonus experience: react native, svelte, webpack.",
+    "expected_top_matches": [
+      "cand_b015"
+    ],
+    "expected_missing_skills": [
+      "react native",
+      "svelte",
+      "webpack"
+    ]
+  },
+  {
+    "id": "bench_016",
+    "candidate_id": "cand_b016",
+    "candidate_name": "Candidate 016 - Frontend UI (redux)",
+    "domain": "Frontend UI",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nFrontend UI Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core react, typescript, next.js services and agile sprint deliverables.\n\nProjects\n- Signature Build (redux): Directly managed complex multi-step form state using Redux Toolkit and React.\n\nTechnical Skills\nreact, typescript, next.js, tailwind, graphql, redux, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Frontend UI specialist experienced in react, typescript, next.js, tailwind who has hands-on delivery specifically with redux (managed complex multi-step form state using Redux Toolk). Required bonus experience: react native, svelte, webpack.",
+    "expected_top_matches": [
+      "cand_b016"
+    ],
+    "expected_missing_skills": [
+      "react native",
+      "svelte",
+      "webpack"
+    ]
+  },
+  {
+    "id": "bench_017",
+    "candidate_id": "cand_b017",
+    "candidate_name": "Candidate 017 - Frontend UI (cypress)",
+    "domain": "Frontend UI",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nFrontend UI Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core react, typescript, next.js services and agile sprint deliverables.\n\nProjects\n- Signature Build (cypress): Directly created deterministic Cypress end-to-end checkout test suites.\n\nTechnical Skills\nreact, typescript, next.js, tailwind, graphql, cypress, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Frontend UI specialist experienced in react, typescript, next.js, tailwind who has hands-on delivery specifically with cypress (created deterministic Cypress end-to-end checkout test ). Required bonus experience: react native, svelte, webpack.",
+    "expected_top_matches": [
+      "cand_b017"
+    ],
+    "expected_missing_skills": [
+      "react native",
+      "svelte",
+      "webpack"
+    ]
+  },
+  {
+    "id": "bench_018",
+    "candidate_id": "cand_b018",
+    "candidate_name": "Candidate 018 - Frontend UI (jest)",
+    "domain": "Frontend UI",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nFrontend UI Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core react, typescript, next.js services and agile sprint deliverables.\n\nProjects\n- Signature Build (jest): Directly reached 92% Jest and Testing Library coverage on design system primitives.\n\nTechnical Skills\nreact, typescript, next.js, tailwind, graphql, jest, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Frontend UI specialist experienced in react, typescript, next.js, tailwind who has hands-on delivery specifically with jest (reached 92% Jest and Testing Library coverage on design). Required bonus experience: react native, svelte, webpack.",
+    "expected_top_matches": [
+      "cand_b018"
+    ],
+    "expected_missing_skills": [
+      "react native",
+      "svelte",
+      "webpack"
+    ]
+  },
+  {
+    "id": "bench_019",
+    "candidate_id": "cand_b019",
+    "candidate_name": "Candidate 019 - Frontend UI (accessibility)",
+    "domain": "Frontend UI",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nFrontend UI Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core react, typescript, next.js services and agile sprint deliverables.\n\nProjects\n- Signature Build (accessibility): Directly led WCAG 2.1 AA keyboard navigation audits across web modals.\n\nTechnical Skills\nreact, typescript, next.js, tailwind, graphql, accessibility, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Frontend UI specialist experienced in react, typescript, next.js, tailwind who has hands-on delivery specifically with accessibility (led WCAG 2.1 AA keyboard navigation audits across web m). Required bonus experience: react native, svelte, webpack.",
+    "expected_top_matches": [
+      "cand_b019"
+    ],
+    "expected_missing_skills": [
+      "react native",
+      "svelte",
+      "webpack"
+    ]
+  },
+  {
+    "id": "bench_020",
+    "candidate_id": "cand_b020",
+    "candidate_name": "Candidate 020 - Frontend UI (css)",
+    "domain": "Frontend UI",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nFrontend UI Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core react, typescript, next.js services and agile sprint deliverables.\n\nProjects\n- Signature Build (css): Directly engineered responsive CSS Grid and subgrid layouts for tablet/mobile.\n\nTechnical Skills\nreact, typescript, next.js, tailwind, graphql, css, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Frontend UI specialist experienced in react, typescript, next.js, tailwind who has hands-on delivery specifically with css (engineered responsive CSS Grid and subgrid layouts for ). Required bonus experience: react native, svelte, webpack.",
+    "expected_top_matches": [
+      "cand_b020"
+    ],
+    "expected_missing_skills": [
+      "react native",
+      "svelte",
+      "webpack"
+    ]
+  },
+  {
+    "id": "bench_021",
+    "candidate_id": "cand_b021",
+    "candidate_name": "Candidate 021 - ML & NLP (langchain)",
+    "domain": "ML & NLP",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nML & NLP Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pytorch, transformers services and agile sprint deliverables.\n\nProjects\n- Signature Build (langchain): Directly built two-stage RAG pipelines using LangChain and FAISS indexes.\n\nTechnical Skills\npython, pytorch, transformers, langchain, faiss, langchain, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a ML & NLP specialist experienced in python, pytorch, transformers, langchain who has hands-on delivery specifically with langchain (built two-stage RAG pipelines using LangChain and FAISS). Required bonus experience: kubeflow, triton, pinecone.",
+    "expected_top_matches": [
+      "cand_b021"
+    ],
+    "expected_missing_skills": [
+      "kubeflow",
+      "triton",
+      "pinecone"
+    ]
+  },
+  {
+    "id": "bench_022",
+    "candidate_id": "cand_b022",
+    "candidate_name": "Candidate 022 - ML & NLP (pytorch)",
+    "domain": "ML & NLP",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nML & NLP Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pytorch, transformers services and agile sprint deliverables.\n\nProjects\n- Signature Build (pytorch): Directly fine-tuned domain bi-encoders in PyTorch with mixed precision.\n\nTechnical Skills\npython, pytorch, transformers, langchain, faiss, pytorch, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a ML & NLP specialist experienced in python, pytorch, transformers, langchain who has hands-on delivery specifically with pytorch (fine-tuned domain bi-encoders in PyTorch with mixed pre). Required bonus experience: kubeflow, triton, pinecone.",
+    "expected_top_matches": [
+      "cand_b022"
+    ],
+    "expected_missing_skills": [
+      "kubeflow",
+      "triton",
+      "pinecone"
+    ]
+  },
+  {
+    "id": "bench_023",
+    "candidate_id": "cand_b023",
+    "candidate_name": "Candidate 023 - ML & NLP (transformers)",
+    "domain": "ML & NLP",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nML & NLP Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pytorch, transformers services and agile sprint deliverables.\n\nProjects\n- Signature Build (transformers): Directly adapted HuggingFace Transformers models with LoRA for legal NER.\n\nTechnical Skills\npython, pytorch, transformers, langchain, faiss, transformers, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a ML & NLP specialist experienced in python, pytorch, transformers, langchain who has hands-on delivery specifically with transformers (adapted HuggingFace Transformers models with LoRA for l). Required bonus experience: kubeflow, triton, pinecone.",
+    "expected_top_matches": [
+      "cand_b023"
+    ],
+    "expected_missing_skills": [
+      "kubeflow",
+      "triton",
+      "pinecone"
+    ]
+  },
+  {
+    "id": "bench_024",
+    "candidate_id": "cand_b024",
+    "candidate_name": "Candidate 024 - ML & NLP (faiss)",
+    "domain": "ML & NLP",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nML & NLP Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pytorch, transformers services and agile sprint deliverables.\n\nProjects\n- Signature Build (faiss): Directly deployed FAISS HNSW indexes serving sub-15ms vector lookups.\n\nTechnical Skills\npython, pytorch, transformers, langchain, faiss, faiss, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a ML & NLP specialist experienced in python, pytorch, transformers, langchain who has hands-on delivery specifically with faiss (deployed FAISS HNSW indexes serving sub-15ms vector loo). Required bonus experience: kubeflow, triton, pinecone.",
+    "expected_top_matches": [
+      "cand_b024"
+    ],
+    "expected_missing_skills": [
+      "kubeflow",
+      "triton",
+      "pinecone"
+    ]
+  },
+  {
+    "id": "bench_025",
+    "candidate_id": "cand_b025",
+    "candidate_name": "Candidate 025 - ML & NLP (spacy)",
+    "domain": "ML & NLP",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nML & NLP Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pytorch, transformers services and agile sprint deliverables.\n\nProjects\n- Signature Build (spacy): Directly trained custom spaCy NER components extracting clinical entities.\n\nTechnical Skills\npython, pytorch, transformers, langchain, faiss, spacy, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a ML & NLP specialist experienced in python, pytorch, transformers, langchain who has hands-on delivery specifically with spacy (trained custom spaCy NER components extracting clinical). Required bonus experience: kubeflow, triton, pinecone.",
+    "expected_top_matches": [
+      "cand_b025"
+    ],
+    "expected_missing_skills": [
+      "kubeflow",
+      "triton",
+      "pinecone"
+    ]
+  },
+  {
+    "id": "bench_026",
+    "candidate_id": "cand_b026",
+    "candidate_name": "Candidate 026 - ML & NLP (huggingface)",
+    "domain": "ML & NLP",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nML & NLP Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pytorch, transformers services and agile sprint deliverables.\n\nProjects\n- Signature Build (huggingface): Directly benchmarked open-weights embedding checkpoints hosted on HuggingFace.\n\nTechnical Skills\npython, pytorch, transformers, langchain, faiss, huggingface, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a ML & NLP specialist experienced in python, pytorch, transformers, langchain who has hands-on delivery specifically with huggingface (benchmarked open-weights embedding checkpoints hosted o). Required bonus experience: kubeflow, triton, pinecone.",
+    "expected_top_matches": [
+      "cand_b026"
+    ],
+    "expected_missing_skills": [
+      "kubeflow",
+      "triton",
+      "pinecone"
+    ]
+  },
+  {
+    "id": "bench_027",
+    "candidate_id": "cand_b027",
+    "candidate_name": "Candidate 027 - ML & NLP (nltk)",
+    "domain": "ML & NLP",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nML & NLP Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pytorch, transformers services and agile sprint deliverables.\n\nProjects\n- Signature Build (nltk): Directly implemented sentence tokenization and corpus cleaning with NLTK.\n\nTechnical Skills\npython, pytorch, transformers, langchain, faiss, nltk, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a ML & NLP specialist experienced in python, pytorch, transformers, langchain who has hands-on delivery specifically with nltk (implemented sentence tokenization and corpus cleaning w). Required bonus experience: kubeflow, triton, pinecone.",
+    "expected_top_matches": [
+      "cand_b027"
+    ],
+    "expected_missing_skills": [
+      "kubeflow",
+      "triton",
+      "pinecone"
+    ]
+  },
+  {
+    "id": "bench_028",
+    "candidate_id": "cand_b028",
+    "candidate_name": "Candidate 028 - ML & NLP (rag)",
+    "domain": "ML & NLP",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nML & NLP Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pytorch, transformers services and agile sprint deliverables.\n\nProjects\n- Signature Build (rag): Directly designed citation-verified RAG workflows with verbatim quote verification.\n\nTechnical Skills\npython, pytorch, transformers, langchain, faiss, rag, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a ML & NLP specialist experienced in python, pytorch, transformers, langchain who has hands-on delivery specifically with rag (designed citation-verified RAG workflows with verbatim ). Required bonus experience: kubeflow, triton, pinecone.",
+    "expected_top_matches": [
+      "cand_b028"
+    ],
+    "expected_missing_skills": [
+      "kubeflow",
+      "triton",
+      "pinecone"
+    ]
+  },
+  {
+    "id": "bench_029",
+    "candidate_id": "cand_b029",
+    "candidate_name": "Candidate 029 - ML & NLP (lora)",
+    "domain": "ML & NLP",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nML & NLP Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pytorch, transformers services and agile sprint deliverables.\n\nProjects\n- Signature Build (lora): Directly compressed parameter-efficient LoRA adapters in PyTorch for 8GB GPUs.\n\nTechnical Skills\npython, pytorch, transformers, langchain, faiss, lora, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a ML & NLP specialist experienced in python, pytorch, transformers, langchain who has hands-on delivery specifically with lora (compressed parameter-efficient LoRA adapters in PyTorch). Required bonus experience: kubeflow, triton, pinecone.",
+    "expected_top_matches": [
+      "cand_b029"
+    ],
+    "expected_missing_skills": [
+      "kubeflow",
+      "triton",
+      "pinecone"
+    ]
+  },
+  {
+    "id": "bench_030",
+    "candidate_id": "cand_b030",
+    "candidate_name": "Candidate 030 - ML & NLP (evaluation)",
+    "domain": "ML & NLP",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nML & NLP Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pytorch, transformers services and agile sprint deliverables.\n\nProjects\n- Signature Build (evaluation): Directly built MRR and Precision@K retrieval benchmarks in Python for RAG tuning.\n\nTechnical Skills\npython, pytorch, transformers, langchain, faiss, evaluation, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a ML & NLP specialist experienced in python, pytorch, transformers, langchain who has hands-on delivery specifically with evaluation (built MRR and Precision@K retrieval benchmarks in Pytho). Required bonus experience: kubeflow, triton, pinecone.",
+    "expected_top_matches": [
+      "cand_b030"
+    ],
+    "expected_missing_skills": [
+      "kubeflow",
+      "triton",
+      "pinecone"
+    ]
+  },
+  {
+    "id": "bench_031",
+    "candidate_id": "cand_b031",
+    "candidate_name": "Candidate 031 - DevOps & Cloud (kubernetes)",
+    "domain": "DevOps & Cloud",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nDevOps & Cloud Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core kubernetes, docker, terraform services and agile sprint deliverables.\n\nProjects\n- Signature Build (kubernetes): Directly managed multi-AZ AWS EKS Kubernetes clusters with Helm rollouts.\n\nTechnical Skills\nkubernetes, docker, terraform, aws, prometheus, kubernetes, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a DevOps & Cloud specialist experienced in kubernetes, docker, terraform, aws who has hands-on delivery specifically with kubernetes (managed multi-AZ AWS EKS Kubernetes clusters with Helm ). Required bonus experience: azure, gcp, istio.",
+    "expected_top_matches": [
+      "cand_b031"
+    ],
+    "expected_missing_skills": [
+      "azure",
+      "gcp",
+      "istio"
+    ]
+  },
+  {
+    "id": "bench_032",
+    "candidate_id": "cand_b032",
+    "candidate_name": "Candidate 032 - DevOps & Cloud (terraform)",
+    "domain": "DevOps & Cloud",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nDevOps & Cloud Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core kubernetes, docker, terraform services and agile sprint deliverables.\n\nProjects\n- Signature Build (terraform): Directly codified VPC, RDS, and IAM modules in Terraform state workspaces.\n\nTechnical Skills\nkubernetes, docker, terraform, aws, prometheus, terraform, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a DevOps & Cloud specialist experienced in kubernetes, docker, terraform, aws who has hands-on delivery specifically with terraform (codified VPC, RDS, and IAM modules in Terraform state w). Required bonus experience: azure, gcp, istio.",
+    "expected_top_matches": [
+      "cand_b032"
+    ],
+    "expected_missing_skills": [
+      "azure",
+      "gcp",
+      "istio"
+    ]
+  },
+  {
+    "id": "bench_033",
+    "candidate_id": "cand_b033",
+    "candidate_name": "Candidate 033 - DevOps & Cloud (docker)",
+    "domain": "DevOps & Cloud",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nDevOps & Cloud Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core kubernetes, docker, terraform services and agile sprint deliverables.\n\nProjects\n- Signature Build (docker): Directly hardened distroless Docker images with automated Trivy CVE checks.\n\nTechnical Skills\nkubernetes, docker, terraform, aws, prometheus, docker, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a DevOps & Cloud specialist experienced in kubernetes, docker, terraform, aws who has hands-on delivery specifically with docker (hardened distroless Docker images with automated Trivy ). Required bonus experience: azure, gcp, istio.",
+    "expected_top_matches": [
+      "cand_b033"
+    ],
+    "expected_missing_skills": [
+      "azure",
+      "gcp",
+      "istio"
+    ]
+  },
+  {
+    "id": "bench_034",
+    "candidate_id": "cand_b034",
+    "candidate_name": "Candidate 034 - DevOps & Cloud (prometheus)",
+    "domain": "DevOps & Cloud",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nDevOps & Cloud Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core kubernetes, docker, terraform services and agile sprint deliverables.\n\nProjects\n- Signature Build (prometheus): Directly configured Prometheus alerting rules and Grafana latency SLO dashboards.\n\nTechnical Skills\nkubernetes, docker, terraform, aws, prometheus, prometheus, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a DevOps & Cloud specialist experienced in kubernetes, docker, terraform, aws who has hands-on delivery specifically with prometheus (configured Prometheus alerting rules and Grafana latenc). Required bonus experience: azure, gcp, istio.",
+    "expected_top_matches": [
+      "cand_b034"
+    ],
+    "expected_missing_skills": [
+      "azure",
+      "gcp",
+      "istio"
+    ]
+  },
+  {
+    "id": "bench_035",
+    "candidate_id": "cand_b035",
+    "candidate_name": "Candidate 035 - DevOps & Cloud (jenkins)",
+    "domain": "DevOps & Cloud",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nDevOps & Cloud Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core kubernetes, docker, terraform services and agile sprint deliverables.\n\nProjects\n- Signature Build (jenkins): Directly maintained declarative Jenkins CI/CD pipelines across 25 services.\n\nTechnical Skills\nkubernetes, docker, terraform, aws, prometheus, jenkins, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a DevOps & Cloud specialist experienced in kubernetes, docker, terraform, aws who has hands-on delivery specifically with jenkins (maintained declarative Jenkins CI/CD pipelines across 2). Required bonus experience: azure, gcp, istio.",
+    "expected_top_matches": [
+      "cand_b035"
+    ],
+    "expected_missing_skills": [
+      "azure",
+      "gcp",
+      "istio"
+    ]
+  },
+  {
+    "id": "bench_036",
+    "candidate_id": "cand_b036",
+    "candidate_name": "Candidate 036 - DevOps & Cloud (ansible)",
+    "domain": "DevOps & Cloud",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nDevOps & Cloud Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core kubernetes, docker, terraform services and agile sprint deliverables.\n\nProjects\n- Signature Build (ansible): Directly automated Linux bastion hardening and zero-downtime Ansible patching.\n\nTechnical Skills\nkubernetes, docker, terraform, aws, prometheus, ansible, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a DevOps & Cloud specialist experienced in kubernetes, docker, terraform, aws who has hands-on delivery specifically with ansible (automated Linux bastion hardening and zero-downtime Ans). Required bonus experience: azure, gcp, istio.",
+    "expected_top_matches": [
+      "cand_b036"
+    ],
+    "expected_missing_skills": [
+      "azure",
+      "gcp",
+      "istio"
+    ]
+  },
+  {
+    "id": "bench_037",
+    "candidate_id": "cand_b037",
+    "candidate_name": "Candidate 037 - DevOps & Cloud (github actions)",
+    "domain": "DevOps & Cloud",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nDevOps & Cloud Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core kubernetes, docker, terraform services and agile sprint deliverables.\n\nProjects\n- Signature Build (github actions): Directly authored reusable GitHub Actions release workflows for microservices.\n\nTechnical Skills\nkubernetes, docker, terraform, aws, prometheus, github actions, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a DevOps & Cloud specialist experienced in kubernetes, docker, terraform, aws who has hands-on delivery specifically with github actions (authored reusable GitHub Actions release workflows for ). Required bonus experience: azure, gcp, istio.",
+    "expected_top_matches": [
+      "cand_b037"
+    ],
+    "expected_missing_skills": [
+      "azure",
+      "gcp",
+      "istio"
+    ]
+  },
+  {
+    "id": "bench_038",
+    "candidate_id": "cand_b038",
+    "candidate_name": "Candidate 038 - DevOps & Cloud (aws)",
+    "domain": "DevOps & Cloud",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nDevOps & Cloud Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core kubernetes, docker, terraform services and agile sprint deliverables.\n\nProjects\n- Signature Build (aws): Directly reduced AWS EC2 and S3 egress spend by 28% via Spot scaling.\n\nTechnical Skills\nkubernetes, docker, terraform, aws, prometheus, aws, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a DevOps & Cloud specialist experienced in kubernetes, docker, terraform, aws who has hands-on delivery specifically with aws (reduced AWS EC2 and S3 egress spend by 28% via Spot sca). Required bonus experience: azure, gcp, istio.",
+    "expected_top_matches": [
+      "cand_b038"
+    ],
+    "expected_missing_skills": [
+      "azure",
+      "gcp",
+      "istio"
+    ]
+  },
+  {
+    "id": "bench_039",
+    "candidate_id": "cand_b039",
+    "candidate_name": "Candidate 039 - DevOps & Cloud (nginx)",
+    "domain": "DevOps & Cloud",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nDevOps & Cloud Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core kubernetes, docker, terraform services and agile sprint deliverables.\n\nProjects\n- Signature Build (nginx): Directly tuned Nginx reverse proxy rate limiting and mTLS termination.\n\nTechnical Skills\nkubernetes, docker, terraform, aws, prometheus, nginx, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a DevOps & Cloud specialist experienced in kubernetes, docker, terraform, aws who has hands-on delivery specifically with nginx (tuned Nginx reverse proxy rate limiting and mTLS termin). Required bonus experience: azure, gcp, istio.",
+    "expected_top_matches": [
+      "cand_b039"
+    ],
+    "expected_missing_skills": [
+      "azure",
+      "gcp",
+      "istio"
+    ]
+  },
+  {
+    "id": "bench_040",
+    "candidate_id": "cand_b040",
+    "candidate_name": "Candidate 040 - DevOps & Cloud (bash)",
+    "domain": "DevOps & Cloud",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nDevOps & Cloud Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core kubernetes, docker, terraform services and agile sprint deliverables.\n\nProjects\n- Signature Build (bash): Directly wrote Bash smoke-test harnesses validating blue-green ECS deployments.\n\nTechnical Skills\nkubernetes, docker, terraform, aws, prometheus, bash, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a DevOps & Cloud specialist experienced in kubernetes, docker, terraform, aws who has hands-on delivery specifically with bash (wrote Bash smoke-test harnesses validating blue-green E). Required bonus experience: azure, gcp, istio.",
+    "expected_top_matches": [
+      "cand_b040"
+    ],
+    "expected_missing_skills": [
+      "azure",
+      "gcp",
+      "istio"
+    ]
+  },
+  {
+    "id": "bench_041",
+    "candidate_id": "cand_b041",
+    "candidate_name": "Candidate 041 - Data Engineering (airflow)",
+    "domain": "Data Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Engineering Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, sql, airflow services and agile sprint deliverables.\n\nProjects\n- Signature Build (airflow): Directly orchestrated 60 daily Airflow ETL DAGs loading Parquet lakehouses.\n\nTechnical Skills\npython, sql, airflow, snowflake, kafka, airflow, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Engineering specialist experienced in python, sql, airflow, snowflake who has hands-on delivery specifically with airflow (orchestrated 60 daily Airflow ETL DAGs loading Parquet ). Required bonus experience: databricks, redshift, bigquery.",
+    "expected_top_matches": [
+      "cand_b041"
+    ],
+    "expected_missing_skills": [
+      "databricks",
+      "redshift",
+      "bigquery"
+    ]
+  },
+  {
+    "id": "bench_042",
+    "candidate_id": "cand_b042",
+    "candidate_name": "Candidate 042 - Data Engineering (snowflake)",
+    "domain": "Data Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Engineering Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, sql, airflow services and agile sprint deliverables.\n\nProjects\n- Signature Build (snowflake): Directly modeled star-schema Snowflake warehouses cutting compute credits by 35%.\n\nTechnical Skills\npython, sql, airflow, snowflake, kafka, snowflake, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Engineering specialist experienced in python, sql, airflow, snowflake who has hands-on delivery specifically with snowflake (modeled star-schema Snowflake warehouses cutting comput). Required bonus experience: databricks, redshift, bigquery.",
+    "expected_top_matches": [
+      "cand_b042"
+    ],
+    "expected_missing_skills": [
+      "databricks",
+      "redshift",
+      "bigquery"
+    ]
+  },
+  {
+    "id": "bench_043",
+    "candidate_id": "cand_b043",
+    "candidate_name": "Candidate 043 - Data Engineering (kafka)",
+    "domain": "Data Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Engineering Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, sql, airflow services and agile sprint deliverables.\n\nProjects\n- Signature Build (kafka): Directly built Kafka streaming consumers ingesting 150k clickstream events/min.\n\nTechnical Skills\npython, sql, airflow, snowflake, kafka, kafka, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Engineering specialist experienced in python, sql, airflow, snowflake who has hands-on delivery specifically with kafka (built Kafka streaming consumers ingesting 150k clickstr). Required bonus experience: databricks, redshift, bigquery.",
+    "expected_top_matches": [
+      "cand_b043"
+    ],
+    "expected_missing_skills": [
+      "databricks",
+      "redshift",
+      "bigquery"
+    ]
+  },
+  {
+    "id": "bench_044",
+    "candidate_id": "cand_b044",
+    "candidate_name": "Candidate 044 - Data Engineering (pyspark)",
+    "domain": "Data Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Engineering Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, sql, airflow services and agile sprint deliverables.\n\nProjects\n- Signature Build (pyspark): Directly tuned PySpark shuffle partitions processing 8TB daily raw logs.\n\nTechnical Skills\npython, sql, airflow, snowflake, kafka, pyspark, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Engineering specialist experienced in python, sql, airflow, snowflake who has hands-on delivery specifically with pyspark (tuned PySpark shuffle partitions processing 8TB daily r). Required bonus experience: databricks, redshift, bigquery.",
+    "expected_top_matches": [
+      "cand_b044"
+    ],
+    "expected_missing_skills": [
+      "databricks",
+      "redshift",
+      "bigquery"
+    ]
+  },
+  {
+    "id": "bench_045",
+    "candidate_id": "cand_b045",
+    "candidate_name": "Candidate 045 - Data Engineering (dbt)",
+    "domain": "Data Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Engineering Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, sql, airflow services and agile sprint deliverables.\n\nProjects\n- Signature Build (dbt): Directly modularized SQL transformation tests and lineage documentation via dbt.\n\nTechnical Skills\npython, sql, airflow, snowflake, kafka, dbt, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Engineering specialist experienced in python, sql, airflow, snowflake who has hands-on delivery specifically with dbt (modularized SQL transformation tests and lineage docume). Required bonus experience: databricks, redshift, bigquery.",
+    "expected_top_matches": [
+      "cand_b045"
+    ],
+    "expected_missing_skills": [
+      "databricks",
+      "redshift",
+      "bigquery"
+    ]
+  },
+  {
+    "id": "bench_046",
+    "candidate_id": "cand_b046",
+    "candidate_name": "Candidate 046 - Data Engineering (postgresql)",
+    "domain": "Data Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Engineering Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, sql, airflow services and agile sprint deliverables.\n\nProjects\n- Signature Build (postgresql): Directly configured Debezium CDC replication from PostgreSQL into Snowflake.\n\nTechnical Skills\npython, sql, airflow, snowflake, kafka, postgresql, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Engineering specialist experienced in python, sql, airflow, snowflake who has hands-on delivery specifically with postgresql (configured Debezium CDC replication from PostgreSQL int). Required bonus experience: databricks, redshift, bigquery.",
+    "expected_top_matches": [
+      "cand_b046"
+    ],
+    "expected_missing_skills": [
+      "databricks",
+      "redshift",
+      "bigquery"
+    ]
+  },
+  {
+    "id": "bench_047",
+    "candidate_id": "cand_b047",
+    "candidate_name": "Candidate 047 - Data Engineering (python)",
+    "domain": "Data Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Engineering Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, sql, airflow services and agile sprint deliverables.\n\nProjects\n- Signature Build (python): Directly engineered Pydantic-validated Python ingestion connectors for SaaS.\n\nTechnical Skills\npython, sql, airflow, snowflake, kafka, python, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Engineering specialist experienced in python, sql, airflow, snowflake who has hands-on delivery specifically with python (engineered Pydantic-validated Python ingestion connecto). Required bonus experience: databricks, redshift, bigquery.",
+    "expected_top_matches": [
+      "cand_b047"
+    ],
+    "expected_missing_skills": [
+      "databricks",
+      "redshift",
+      "bigquery"
+    ]
+  },
+  {
+    "id": "bench_048",
+    "candidate_id": "cand_b048",
+    "candidate_name": "Candidate 048 - Data Engineering (sql)",
+    "domain": "Data Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Engineering Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, sql, airflow services and agile sprint deliverables.\n\nProjects\n- Signature Build (sql): Directly wrote window-function SQL aggregations powering revenue cohort KPIs.\n\nTechnical Skills\npython, sql, airflow, snowflake, kafka, sql, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Engineering specialist experienced in python, sql, airflow, snowflake who has hands-on delivery specifically with sql (wrote window-function SQL aggregations powering revenue). Required bonus experience: databricks, redshift, bigquery.",
+    "expected_top_matches": [
+      "cand_b048"
+    ],
+    "expected_missing_skills": [
+      "databricks",
+      "redshift",
+      "bigquery"
+    ]
+  },
+  {
+    "id": "bench_049",
+    "candidate_id": "cand_b049",
+    "candidate_name": "Candidate 049 - Data Engineering (lakehouse)",
+    "domain": "Data Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Engineering Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, sql, airflow services and agile sprint deliverables.\n\nProjects\n- Signature Build (lakehouse): Directly standardized medallion bronze-silver-gold Delta tables in SQL.\n\nTechnical Skills\npython, sql, airflow, snowflake, kafka, lakehouse, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Engineering specialist experienced in python, sql, airflow, snowflake who has hands-on delivery specifically with lakehouse (standardized medallion bronze-silver-gold Delta tables ). Required bonus experience: databricks, redshift, bigquery.",
+    "expected_top_matches": [
+      "cand_b049"
+    ],
+    "expected_missing_skills": [
+      "databricks",
+      "redshift",
+      "bigquery"
+    ]
+  },
+  {
+    "id": "bench_050",
+    "candidate_id": "cand_b050",
+    "candidate_name": "Candidate 050 - Data Engineering (dead-letter)",
+    "domain": "Data Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Engineering Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, sql, airflow services and agile sprint deliverables.\n\nProjects\n- Signature Build (dead-letter): Directly implemented Kafka dead-letter retry topics for malformed JSON events.\n\nTechnical Skills\npython, sql, airflow, snowflake, kafka, dead-letter, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Engineering specialist experienced in python, sql, airflow, snowflake who has hands-on delivery specifically with dead-letter (implemented Kafka dead-letter retry topics for malforme). Required bonus experience: databricks, redshift, bigquery.",
+    "expected_top_matches": [
+      "cand_b050"
+    ],
+    "expected_missing_skills": [
+      "databricks",
+      "redshift",
+      "bigquery"
+    ]
+  },
+  {
+    "id": "bench_051",
+    "candidate_id": "cand_b051",
+    "candidate_name": "Candidate 051 - Java Enterprise (spring boot)",
+    "domain": "Java Enterprise",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nJava Enterprise Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core java, spring boot, hibernate services and agile sprint deliverables.\n\nProjects\n- Signature Build (spring boot): Directly architected Spring Boot payment APIs with OAuth2 resource servers.\n\nTechnical Skills\njava, spring boot, hibernate, mysql, microservices, spring boot, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Java Enterprise specialist experienced in java, spring boot, hibernate, mysql who has hands-on delivery specifically with spring boot (architected Spring Boot payment APIs with OAuth2 resour). Required bonus experience: quarkus, openshift, oracle.",
+    "expected_top_matches": [
+      "cand_b051"
+    ],
+    "expected_missing_skills": [
+      "quarkus",
+      "openshift",
+      "oracle"
+    ]
+  },
+  {
+    "id": "bench_052",
+    "candidate_id": "cand_b052",
+    "candidate_name": "Candidate 052 - Java Enterprise (hibernate)",
+    "domain": "Java Enterprise",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nJava Enterprise Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core java, spring boot, hibernate services and agile sprint deliverables.\n\nProjects\n- Signature Build (hibernate): Directly eliminated N+1 Hibernate ORM queries across core banking endpoints.\n\nTechnical Skills\njava, spring boot, hibernate, mysql, microservices, hibernate, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Java Enterprise specialist experienced in java, spring boot, hibernate, mysql who has hands-on delivery specifically with hibernate (eliminated N+1 Hibernate ORM queries across core bankin). Required bonus experience: quarkus, openshift, oracle.",
+    "expected_top_matches": [
+      "cand_b052"
+    ],
+    "expected_missing_skills": [
+      "quarkus",
+      "openshift",
+      "oracle"
+    ]
+  },
+  {
+    "id": "bench_053",
+    "candidate_id": "cand_b053",
+    "candidate_name": "Candidate 053 - Java Enterprise (java)",
+    "domain": "Java Enterprise",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nJava Enterprise Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core java, spring boot, hibernate services and agile sprint deliverables.\n\nProjects\n- Signature Build (java): Directly led Java 17 LTS virtual-thread migrations across 18 backend services.\n\nTechnical Skills\njava, spring boot, hibernate, mysql, microservices, java, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Java Enterprise specialist experienced in java, spring boot, hibernate, mysql who has hands-on delivery specifically with java (led Java 17 LTS virtual-thread migrations across 18 bac). Required bonus experience: quarkus, openshift, oracle.",
+    "expected_top_matches": [
+      "cand_b053"
+    ],
+    "expected_missing_skills": [
+      "quarkus",
+      "openshift",
+      "oracle"
+    ]
+  },
+  {
+    "id": "bench_054",
+    "candidate_id": "cand_b054",
+    "candidate_name": "Candidate 054 - Java Enterprise (kafka)",
+    "domain": "Java Enterprise",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nJava Enterprise Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core java, spring boot, hibernate services and agile sprint deliverables.\n\nProjects\n- Signature Build (kafka): Directly implemented idempotent Kafka consumers for ledger reconciliation.\n\nTechnical Skills\njava, spring boot, hibernate, mysql, microservices, kafka, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Java Enterprise specialist experienced in java, spring boot, hibernate, mysql who has hands-on delivery specifically with kafka (implemented idempotent Kafka consumers for ledger recon). Required bonus experience: quarkus, openshift, oracle.",
+    "expected_top_matches": [
+      "cand_b054"
+    ],
+    "expected_missing_skills": [
+      "quarkus",
+      "openshift",
+      "oracle"
+    ]
+  },
+  {
+    "id": "bench_055",
+    "candidate_id": "cand_b055",
+    "candidate_name": "Candidate 055 - Java Enterprise (mysql)",
+    "domain": "Java Enterprise",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nJava Enterprise Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core java, spring boot, hibernate services and agile sprint deliverables.\n\nProjects\n- Signature Build (mysql): Directly tuned MySQL composite indexes handling 12k writes per second.\n\nTechnical Skills\njava, spring boot, hibernate, mysql, microservices, mysql, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Java Enterprise specialist experienced in java, spring boot, hibernate, mysql who has hands-on delivery specifically with mysql (tuned MySQL composite indexes handling 12k writes per s). Required bonus experience: quarkus, openshift, oracle.",
+    "expected_top_matches": [
+      "cand_b055"
+    ],
+    "expected_missing_skills": [
+      "quarkus",
+      "openshift",
+      "oracle"
+    ]
+  },
+  {
+    "id": "bench_056",
+    "candidate_id": "cand_b056",
+    "candidate_name": "Candidate 056 - Java Enterprise (microservices)",
+    "domain": "Java Enterprise",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nJava Enterprise Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core java, spring boot, hibernate services and agile sprint deliverables.\n\nProjects\n- Signature Build (microservices): Directly decomposed a legacy monolith into domain-bounded Spring Boot APIs.\n\nTechnical Skills\njava, spring boot, hibernate, mysql, microservices, microservices, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Java Enterprise specialist experienced in java, spring boot, hibernate, mysql who has hands-on delivery specifically with microservices (decomposed a legacy monolith into domain-bounded Spring). Required bonus experience: quarkus, openshift, oracle.",
+    "expected_top_matches": [
+      "cand_b056"
+    ],
+    "expected_missing_skills": [
+      "quarkus",
+      "openshift",
+      "oracle"
+    ]
+  },
+  {
+    "id": "bench_057",
+    "candidate_id": "cand_b057",
+    "candidate_name": "Candidate 057 - Java Enterprise (rest)",
+    "domain": "Java Enterprise",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nJava Enterprise Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core java, spring boot, hibernate services and agile sprint deliverables.\n\nProjects\n- Signature Build (rest): Directly standardized OpenAPI 3 REST contracts and Maven integration gates.\n\nTechnical Skills\njava, spring boot, hibernate, mysql, microservices, rest, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Java Enterprise specialist experienced in java, spring boot, hibernate, mysql who has hands-on delivery specifically with rest (standardized OpenAPI 3 REST contracts and Maven integra). Required bonus experience: quarkus, openshift, oracle.",
+    "expected_top_matches": [
+      "cand_b057"
+    ],
+    "expected_missing_skills": [
+      "quarkus",
+      "openshift",
+      "oracle"
+    ]
+  },
+  {
+    "id": "bench_058",
+    "candidate_id": "cand_b058",
+    "candidate_name": "Candidate 058 - Java Enterprise (docker)",
+    "domain": "Java Enterprise",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nJava Enterprise Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core java, spring boot, hibernate services and agile sprint deliverables.\n\nProjects\n- Signature Build (docker): Directly containerized JVM services with Jib and layered Docker images.\n\nTechnical Skills\njava, spring boot, hibernate, mysql, microservices, docker, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Java Enterprise specialist experienced in java, spring boot, hibernate, mysql who has hands-on delivery specifically with docker (containerized JVM services with Jib and layered Docker ). Required bonus experience: quarkus, openshift, oracle.",
+    "expected_top_matches": [
+      "cand_b058"
+    ],
+    "expected_missing_skills": [
+      "quarkus",
+      "openshift",
+      "oracle"
+    ]
+  },
+  {
+    "id": "bench_059",
+    "candidate_id": "cand_b059",
+    "candidate_name": "Candidate 059 - Java Enterprise (spring)",
+    "domain": "Java Enterprise",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nJava Enterprise Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core java, spring boot, hibernate services and agile sprint deliverables.\n\nProjects\n- Signature Build (spring): Directly configured Spring Cloud Resilience4j circuit breakers against timeouts.\n\nTechnical Skills\njava, spring boot, hibernate, mysql, microservices, spring, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Java Enterprise specialist experienced in java, spring boot, hibernate, mysql who has hands-on delivery specifically with spring (configured Spring Cloud Resilience4j circuit breakers a). Required bonus experience: quarkus, openshift, oracle.",
+    "expected_top_matches": [
+      "cand_b059"
+    ],
+    "expected_missing_skills": [
+      "quarkus",
+      "openshift",
+      "oracle"
+    ]
+  },
+  {
+    "id": "bench_060",
+    "candidate_id": "cand_b060",
+    "candidate_name": "Candidate 060 - Java Enterprise (junit)",
+    "domain": "Java Enterprise",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nJava Enterprise Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core java, spring boot, hibernate services and agile sprint deliverables.\n\nProjects\n- Signature Build (junit): Directly established contract testing and JUnit 5 suites for banking APIs.\n\nTechnical Skills\njava, spring boot, hibernate, mysql, microservices, junit, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Java Enterprise specialist experienced in java, spring boot, hibernate, mysql who has hands-on delivery specifically with junit (established contract testing and JUnit 5 suites for ban). Required bonus experience: quarkus, openshift, oracle.",
+    "expected_top_matches": [
+      "cand_b060"
+    ],
+    "expected_missing_skills": [
+      "quarkus",
+      "openshift",
+      "oracle"
+    ]
+  },
+  {
+    "id": "bench_061",
+    "candidate_id": "cand_b061",
+    "candidate_name": "Candidate 061 - Cybersecurity (splunk)",
+    "domain": "Cybersecurity",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nCybersecurity Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core linux, splunk, python services and agile sprint deliverables.\n\nProjects\n- Signature Build (splunk): Directly authored Splunk SIEM correlation detections catching credential stuffing.\n\nTechnical Skills\nlinux, splunk, python, cryptography, splunk, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Cybersecurity specialist experienced in linux, splunk, python, cryptography who has hands-on delivery specifically with splunk (authored Splunk SIEM correlation detections catching cr). Required bonus experience: crowdstrike, ghidra, cissp.",
+    "expected_top_matches": [
+      "cand_b061"
+    ],
+    "expected_missing_skills": [
+      "crowdstrike",
+      "ghidra",
+      "cissp"
+    ]
+  },
+  {
+    "id": "bench_062",
+    "candidate_id": "cand_b062",
+    "candidate_name": "Candidate 062 - Cybersecurity (linux)",
+    "domain": "Cybersecurity",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nCybersecurity Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core linux, splunk, python services and agile sprint deliverables.\n\nProjects\n- Signature Build (linux): Directly enforced CIS benchmark Linux hardening and auditd kernel rules.\n\nTechnical Skills\nlinux, splunk, python, cryptography, linux, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Cybersecurity specialist experienced in linux, splunk, python, cryptography who has hands-on delivery specifically with linux (enforced CIS benchmark Linux hardening and auditd kerne). Required bonus experience: crowdstrike, ghidra, cissp.",
+    "expected_top_matches": [
+      "cand_b062"
+    ],
+    "expected_missing_skills": [
+      "crowdstrike",
+      "ghidra",
+      "cissp"
+    ]
+  },
+  {
+    "id": "bench_063",
+    "candidate_id": "cand_b063",
+    "candidate_name": "Candidate 063 - Cybersecurity (cryptography)",
+    "domain": "Cybersecurity",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nCybersecurity Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core linux, splunk, python services and agile sprint deliverables.\n\nProjects\n- Signature Build (cryptography): Directly audited TLS 1.3 cipher suites and KMS envelope key rotation.\n\nTechnical Skills\nlinux, splunk, python, cryptography, cryptography, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Cybersecurity specialist experienced in linux, splunk, python, cryptography who has hands-on delivery specifically with cryptography (audited TLS 1.3 cipher suites and KMS envelope key rota). Required bonus experience: crowdstrike, ghidra, cissp.",
+    "expected_top_matches": [
+      "cand_b063"
+    ],
+    "expected_missing_skills": [
+      "crowdstrike",
+      "ghidra",
+      "cissp"
+    ]
+  },
+  {
+    "id": "bench_064",
+    "candidate_id": "cand_b064",
+    "candidate_name": "Candidate 064 - Cybersecurity (python)",
+    "domain": "Cybersecurity",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nCybersecurity Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core linux, splunk, python services and agile sprint deliverables.\n\nProjects\n- Signature Build (python): Directly wrote automated Python vulnerability scanners parsing Nmap XML.\n\nTechnical Skills\nlinux, splunk, python, cryptography, python, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Cybersecurity specialist experienced in linux, splunk, python, cryptography who has hands-on delivery specifically with python (wrote automated Python vulnerability scanners parsing N). Required bonus experience: crowdstrike, ghidra, cissp.",
+    "expected_top_matches": [
+      "cand_b064"
+    ],
+    "expected_missing_skills": [
+      "crowdstrike",
+      "ghidra",
+      "cissp"
+    ]
+  },
+  {
+    "id": "bench_065",
+    "candidate_id": "cand_b065",
+    "candidate_name": "Candidate 065 - Cybersecurity (penetration)",
+    "domain": "Cybersecurity",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nCybersecurity Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core linux, splunk, python services and agile sprint deliverables.\n\nProjects\n- Signature Build (penetration): Directly executed web API penetration tests uncovering IDOR and SSRF flaws.\n\nTechnical Skills\nlinux, splunk, python, cryptography, penetration, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Cybersecurity specialist experienced in linux, splunk, python, cryptography who has hands-on delivery specifically with penetration (executed web API penetration tests uncovering IDOR and ). Required bonus experience: crowdstrike, ghidra, cissp.",
+    "expected_top_matches": [
+      "cand_b065"
+    ],
+    "expected_missing_skills": [
+      "crowdstrike",
+      "ghidra",
+      "cissp"
+    ]
+  },
+  {
+    "id": "bench_066",
+    "candidate_id": "cand_b066",
+    "candidate_name": "Candidate 066 - Cybersecurity (wireshark)",
+    "domain": "Cybersecurity",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nCybersecurity Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core linux, splunk, python services and agile sprint deliverables.\n\nProjects\n- Signature Build (wireshark): Directly inspected Wireshark packet captures to isolate C2 beaconing.\n\nTechnical Skills\nlinux, splunk, python, cryptography, wireshark, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Cybersecurity specialist experienced in linux, splunk, python, cryptography who has hands-on delivery specifically with wireshark (inspected Wireshark packet captures to isolate C2 beaco). Required bonus experience: crowdstrike, ghidra, cissp.",
+    "expected_top_matches": [
+      "cand_b066"
+    ],
+    "expected_missing_skills": [
+      "crowdstrike",
+      "ghidra",
+      "cissp"
+    ]
+  },
+  {
+    "id": "bench_067",
+    "candidate_id": "cand_b067",
+    "candidate_name": "Candidate 067 - Cybersecurity (iam)",
+    "domain": "Cybersecurity",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nCybersecurity Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core linux, splunk, python services and agile sprint deliverables.\n\nProjects\n- Signature Build (iam): Directly designed least-privilege AWS IAM policies and SAML SSO session rules.\n\nTechnical Skills\nlinux, splunk, python, cryptography, iam, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Cybersecurity specialist experienced in linux, splunk, python, cryptography who has hands-on delivery specifically with iam (designed least-privilege AWS IAM policies and SAML SSO ). Required bonus experience: crowdstrike, ghidra, cissp.",
+    "expected_top_matches": [
+      "cand_b067"
+    ],
+    "expected_missing_skills": [
+      "crowdstrike",
+      "ghidra",
+      "cissp"
+    ]
+  },
+  {
+    "id": "bench_068",
+    "candidate_id": "cand_b068",
+    "candidate_name": "Candidate 068 - Cybersecurity (firewalls)",
+    "domain": "Cybersecurity",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nCybersecurity Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core linux, splunk, python services and agile sprint deliverables.\n\nProjects\n- Signature Build (firewalls): Directly configured stateful perimeter firewall policies and Suricata IDS rules.\n\nTechnical Skills\nlinux, splunk, python, cryptography, firewalls, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Cybersecurity specialist experienced in linux, splunk, python, cryptography who has hands-on delivery specifically with firewalls (configured stateful perimeter firewall policies and Sur). Required bonus experience: crowdstrike, ghidra, cissp.",
+    "expected_top_matches": [
+      "cand_b068"
+    ],
+    "expected_missing_skills": [
+      "crowdstrike",
+      "ghidra",
+      "cissp"
+    ]
+  },
+  {
+    "id": "bench_069",
+    "candidate_id": "cand_b069",
+    "candidate_name": "Candidate 069 - Cybersecurity (burp suite)",
+    "domain": "Cybersecurity",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nCybersecurity Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core linux, splunk, python services and agile sprint deliverables.\n\nProjects\n- Signature Build (burp suite): Directly validated OAuth2 redirect flows manually via Burp Suite Pro.\n\nTechnical Skills\nlinux, splunk, python, cryptography, burp suite, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Cybersecurity specialist experienced in linux, splunk, python, cryptography who has hands-on delivery specifically with burp suite (validated OAuth2 redirect flows manually via Burp Suite). Required bonus experience: crowdstrike, ghidra, cissp.",
+    "expected_top_matches": [
+      "cand_b069"
+    ],
+    "expected_missing_skills": [
+      "crowdstrike",
+      "ghidra",
+      "cissp"
+    ]
+  },
+  {
+    "id": "bench_070",
+    "candidate_id": "cand_b070",
+    "candidate_name": "Candidate 070 - Cybersecurity (soc)",
+    "domain": "Cybersecurity",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nCybersecurity Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core linux, splunk, python services and agile sprint deliverables.\n\nProjects\n- Signature Build (soc): Directly led SOC incident triage playbooks cutting MTTR from 4h to 35m.\n\nTechnical Skills\nlinux, splunk, python, cryptography, soc, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Cybersecurity specialist experienced in linux, splunk, python, cryptography who has hands-on delivery specifically with soc (led SOC incident triage playbooks cutting MTTR from 4h ). Required bonus experience: crowdstrike, ghidra, cissp.",
+    "expected_top_matches": [
+      "cand_b070"
+    ],
+    "expected_missing_skills": [
+      "crowdstrike",
+      "ghidra",
+      "cissp"
+    ]
+  },
+  {
+    "id": "bench_071",
+    "candidate_id": "cand_b071",
+    "candidate_name": "Candidate 071 - Mobile Engineering (swift)",
+    "domain": "Mobile Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nMobile Engineering Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core swift, kotlin, sqlite services and agile sprint deliverables.\n\nProjects\n- Signature Build (swift): Directly built offline-first consumer banking flows in Swift and UIKit.\n\nTechnical Skills\nswift, kotlin, sqlite, git, swift, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Mobile Engineering specialist experienced in swift, kotlin, sqlite, git who has hands-on delivery specifically with swift (built offline-first consumer banking flows in Swift and). Required bonus experience: flutter, react native, webrtc.",
+    "expected_top_matches": [
+      "cand_b071"
+    ],
+    "expected_missing_skills": [
+      "flutter",
+      "react native",
+      "webrtc"
+    ]
+  },
+  {
+    "id": "bench_072",
+    "candidate_id": "cand_b072",
+    "candidate_name": "Candidate 072 - Mobile Engineering (swiftui)",
+    "domain": "Mobile Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nMobile Engineering Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core swift, kotlin, sqlite services and agile sprint deliverables.\n\nProjects\n- Signature Build (swiftui): Directly migrated legacy iOS screens to declarative SwiftUI and Combine.\n\nTechnical Skills\nswift, kotlin, sqlite, git, swiftui, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Mobile Engineering specialist experienced in swift, kotlin, sqlite, git who has hands-on delivery specifically with swiftui (migrated legacy iOS screens to declarative SwiftUI and ). Required bonus experience: flutter, react native, webrtc.",
+    "expected_top_matches": [
+      "cand_b072"
+    ],
+    "expected_missing_skills": [
+      "flutter",
+      "react native",
+      "webrtc"
+    ]
+  },
+  {
+    "id": "bench_073",
+    "candidate_id": "cand_b073",
+    "candidate_name": "Candidate 073 - Mobile Engineering (kotlin)",
+    "domain": "Mobile Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nMobile Engineering Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core swift, kotlin, sqlite services and agile sprint deliverables.\n\nProjects\n- Signature Build (kotlin): Directly engineered Android features with Kotlin Coroutines and MVVM.\n\nTechnical Skills\nswift, kotlin, sqlite, git, kotlin, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Mobile Engineering specialist experienced in swift, kotlin, sqlite, git who has hands-on delivery specifically with kotlin (engineered Android features with Kotlin Coroutines and ). Required bonus experience: flutter, react native, webrtc.",
+    "expected_top_matches": [
+      "cand_b073"
+    ],
+    "expected_missing_skills": [
+      "flutter",
+      "react native",
+      "webrtc"
+    ]
+  },
+  {
+    "id": "bench_074",
+    "candidate_id": "cand_b074",
+    "candidate_name": "Candidate 074 - Mobile Engineering (jetpack compose)",
+    "domain": "Mobile Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nMobile Engineering Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core swift, kotlin, sqlite services and agile sprint deliverables.\n\nProjects\n- Signature Build (jetpack compose): Directly shipped smooth animated UI feeds in Jetpack Compose.\n\nTechnical Skills\nswift, kotlin, sqlite, git, jetpack compose, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Mobile Engineering specialist experienced in swift, kotlin, sqlite, git who has hands-on delivery specifically with jetpack compose (shipped smooth animated UI feeds in Jetpack Compose). Required bonus experience: flutter, react native, webrtc.",
+    "expected_top_matches": [
+      "cand_b074"
+    ],
+    "expected_missing_skills": [
+      "flutter",
+      "react native",
+      "webrtc"
+    ]
+  },
+  {
+    "id": "bench_075",
+    "candidate_id": "cand_b075",
+    "candidate_name": "Candidate 075 - Mobile Engineering (sqlite)",
+    "domain": "Mobile Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nMobile Engineering Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core swift, kotlin, sqlite services and agile sprint deliverables.\n\nProjects\n- Signature Build (sqlite): Directly built encrypted local caches over Room and SQLite WAL mode.\n\nTechnical Skills\nswift, kotlin, sqlite, git, sqlite, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Mobile Engineering specialist experienced in swift, kotlin, sqlite, git who has hands-on delivery specifically with sqlite (built encrypted local caches over Room and SQLite WAL m). Required bonus experience: flutter, react native, webrtc.",
+    "expected_top_matches": [
+      "cand_b075"
+    ],
+    "expected_missing_skills": [
+      "flutter",
+      "react native",
+      "webrtc"
+    ]
+  },
+  {
+    "id": "bench_076",
+    "candidate_id": "cand_b076",
+    "candidate_name": "Candidate 076 - Mobile Engineering (rest)",
+    "domain": "Mobile Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nMobile Engineering Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core swift, kotlin, sqlite services and agile sprint deliverables.\n\nProjects\n- Signature Build (rest): Directly implemented OAuth token-refreshing REST interceptors and sync.\n\nTechnical Skills\nswift, kotlin, sqlite, git, rest, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Mobile Engineering specialist experienced in swift, kotlin, sqlite, git who has hands-on delivery specifically with rest (implemented OAuth token-refreshing REST interceptors an). Required bonus experience: flutter, react native, webrtc.",
+    "expected_top_matches": [
+      "cand_b076"
+    ],
+    "expected_missing_skills": [
+      "flutter",
+      "react native",
+      "webrtc"
+    ]
+  },
+  {
+    "id": "bench_077",
+    "candidate_id": "cand_b077",
+    "candidate_name": "Candidate 077 - Mobile Engineering (performance)",
+    "domain": "Mobile Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nMobile Engineering Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core swift, kotlin, sqlite services and agile sprint deliverables.\n\nProjects\n- Signature Build (performance): Directly cut cold startup latency by 38% across iOS and Android builds.\n\nTechnical Skills\nswift, kotlin, sqlite, git, performance, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Mobile Engineering specialist experienced in swift, kotlin, sqlite, git who has hands-on delivery specifically with performance (cut cold startup latency by 38% across iOS and Android ). Required bonus experience: flutter, react native, webrtc.",
+    "expected_top_matches": [
+      "cand_b077"
+    ],
+    "expected_missing_skills": [
+      "flutter",
+      "react native",
+      "webrtc"
+    ]
+  },
+  {
+    "id": "bench_078",
+    "candidate_id": "cand_b078",
+    "candidate_name": "Candidate 078 - Mobile Engineering (git)",
+    "domain": "Mobile Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nMobile Engineering Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core swift, kotlin, sqlite services and agile sprint deliverables.\n\nProjects\n- Signature Build (git): Directly established Fastlane CI/CD release lanes triggered by Git tags.\n\nTechnical Skills\nswift, kotlin, sqlite, git, git, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Mobile Engineering specialist experienced in swift, kotlin, sqlite, git who has hands-on delivery specifically with git (established Fastlane CI/CD release lanes triggered by G). Required bonus experience: flutter, react native, webrtc.",
+    "expected_top_matches": [
+      "cand_b078"
+    ],
+    "expected_missing_skills": [
+      "flutter",
+      "react native",
+      "webrtc"
+    ]
+  },
+  {
+    "id": "bench_079",
+    "candidate_id": "cand_b079",
+    "candidate_name": "Candidate 079 - Mobile Engineering (coredata)",
+    "domain": "Mobile Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nMobile Engineering Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core swift, kotlin, sqlite services and agile sprint deliverables.\n\nProjects\n- Signature Build (coredata): Directly resolved background CoreData merge conflicts during offline sync.\n\nTechnical Skills\nswift, kotlin, sqlite, git, coredata, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Mobile Engineering specialist experienced in swift, kotlin, sqlite, git who has hands-on delivery specifically with coredata (resolved background CoreData merge conflicts during off). Required bonus experience: flutter, react native, webrtc.",
+    "expected_top_matches": [
+      "cand_b079"
+    ],
+    "expected_missing_skills": [
+      "flutter",
+      "react native",
+      "webrtc"
+    ]
+  },
+  {
+    "id": "bench_080",
+    "candidate_id": "cand_b080",
+    "candidate_name": "Candidate 080 - Mobile Engineering (xcode)",
+    "domain": "Mobile Engineering",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nMobile Engineering Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core swift, kotlin, sqlite services and agile sprint deliverables.\n\nProjects\n- Signature Build (xcode): Directly profiled retain cycles with Xcode Instruments and LeakCanary.\n\nTechnical Skills\nswift, kotlin, sqlite, git, xcode, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Mobile Engineering specialist experienced in swift, kotlin, sqlite, git who has hands-on delivery specifically with xcode (profiled retain cycles with Xcode Instruments and LeakC). Required bonus experience: flutter, react native, webrtc.",
+    "expected_top_matches": [
+      "cand_b080"
+    ],
+    "expected_missing_skills": [
+      "flutter",
+      "react native",
+      "webrtc"
+    ]
+  },
+  {
+    "id": "bench_081",
+    "candidate_id": "cand_b081",
+    "candidate_name": "Candidate 081 - QA & SDET (pytest)",
+    "domain": "QA & SDET",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nQA & SDET Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, jira, jenkins services and agile sprint deliverables.\n\nProjects\n- Signature Build (pytest): Directly built parallel PyTest API verification suites running in Docker.\n\nTechnical Skills\npython, jira, jenkins, docker, pytest, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a QA & SDET specialist experienced in python, jira, jenkins, docker who has hands-on delivery specifically with pytest (built parallel PyTest API verification suites running i). Required bonus experience: appium, jmeter, k6.",
+    "expected_top_matches": [
+      "cand_b081"
+    ],
+    "expected_missing_skills": [
+      "appium",
+      "jmeter",
+      "k6"
+    ]
+  },
+  {
+    "id": "bench_082",
+    "candidate_id": "cand_b082",
+    "candidate_name": "Candidate 082 - QA & SDET (selenium)",
+    "domain": "QA & SDET",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nQA & SDET Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, jira, jenkins services and agile sprint deliverables.\n\nProjects\n- Signature Build (selenium): Directly maintained page-object Selenium WebDriver grids across browsers.\n\nTechnical Skills\npython, jira, jenkins, docker, selenium, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a QA & SDET specialist experienced in python, jira, jenkins, docker who has hands-on delivery specifically with selenium (maintained page-object Selenium WebDriver grids across ). Required bonus experience: appium, jmeter, k6.",
+    "expected_top_matches": [
+      "cand_b082"
+    ],
+    "expected_missing_skills": [
+      "appium",
+      "jmeter",
+      "k6"
+    ]
+  },
+  {
+    "id": "bench_083",
+    "candidate_id": "cand_b083",
+    "candidate_name": "Candidate 083 - QA & SDET (cypress)",
+    "domain": "QA & SDET",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nQA & SDET Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, jira, jenkins services and agile sprint deliverables.\n\nProjects\n- Signature Build (cypress): Directly converted manual smoke checklists into deterministic Cypress specs.\n\nTechnical Skills\npython, jira, jenkins, docker, cypress, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a QA & SDET specialist experienced in python, jira, jenkins, docker who has hands-on delivery specifically with cypress (converted manual smoke checklists into deterministic Cy). Required bonus experience: appium, jmeter, k6.",
+    "expected_top_matches": [
+      "cand_b083"
+    ],
+    "expected_missing_skills": [
+      "appium",
+      "jmeter",
+      "k6"
+    ]
+  },
+  {
+    "id": "bench_084",
+    "candidate_id": "cand_b084",
+    "candidate_name": "Candidate 084 - QA & SDET (jenkins)",
+    "domain": "QA & SDET",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nQA & SDET Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, jira, jenkins services and agile sprint deliverables.\n\nProjects\n- Signature Build (jenkins): Directly wired Jenkins PR quality gates blocking merges on regressions.\n\nTechnical Skills\npython, jira, jenkins, docker, jenkins, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a QA & SDET specialist experienced in python, jira, jenkins, docker who has hands-on delivery specifically with jenkins (wired Jenkins PR quality gates blocking merges on regre). Required bonus experience: appium, jmeter, k6.",
+    "expected_top_matches": [
+      "cand_b084"
+    ],
+    "expected_missing_skills": [
+      "appium",
+      "jmeter",
+      "k6"
+    ]
+  },
+  {
+    "id": "bench_085",
+    "candidate_id": "cand_b085",
+    "candidate_name": "Candidate 085 - QA & SDET (jira)",
+    "domain": "QA & SDET",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nQA & SDET Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, jira, jenkins services and agile sprint deliverables.\n\nProjects\n- Signature Build (jira): Directly automated Jira defect triage tagging failing commit hashes cleanly.\n\nTechnical Skills\npython, jira, jenkins, docker, jira, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a QA & SDET specialist experienced in python, jira, jenkins, docker who has hands-on delivery specifically with jira (automated Jira defect triage tagging failing commit has). Required bonus experience: appium, jmeter, k6.",
+    "expected_top_matches": [
+      "cand_b085"
+    ],
+    "expected_missing_skills": [
+      "appium",
+      "jmeter",
+      "k6"
+    ]
+  },
+  {
+    "id": "bench_086",
+    "candidate_id": "cand_b086",
+    "candidate_name": "Candidate 086 - QA & SDET (docker)",
+    "domain": "QA & SDET",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nQA & SDET Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, jira, jenkins services and agile sprint deliverables.\n\nProjects\n- Signature Build (docker): Directly orchestrated ephemeral Docker test harnesses on every pull request.\n\nTechnical Skills\npython, jira, jenkins, docker, docker, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a QA & SDET specialist experienced in python, jira, jenkins, docker who has hands-on delivery specifically with docker (orchestrated ephemeral Docker test harnesses on every p). Required bonus experience: appium, jmeter, k6.",
+    "expected_top_matches": [
+      "cand_b086"
+    ],
+    "expected_missing_skills": [
+      "appium",
+      "jmeter",
+      "k6"
+    ]
+  },
+  {
+    "id": "bench_087",
+    "candidate_id": "cand_b087",
+    "candidate_name": "Candidate 087 - QA & SDET (python)",
+    "domain": "QA & SDET",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nQA & SDET Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, jira, jenkins services and agile sprint deliverables.\n\nProjects\n- Signature Build (python): Directly created synthetic test-data factories in Python for edge-case QA.\n\nTechnical Skills\npython, jira, jenkins, docker, python, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a QA & SDET specialist experienced in python, jira, jenkins, docker who has hands-on delivery specifically with python (created synthetic test-data factories in Python for edg). Required bonus experience: appium, jmeter, k6.",
+    "expected_top_matches": [
+      "cand_b087"
+    ],
+    "expected_missing_skills": [
+      "appium",
+      "jmeter",
+      "k6"
+    ]
+  },
+  {
+    "id": "bench_088",
+    "candidate_id": "cand_b088",
+    "candidate_name": "Candidate 088 - QA & SDET (ci/cd)",
+    "domain": "QA & SDET",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nQA & SDET Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, jira, jenkins services and agile sprint deliverables.\n\nProjects\n- Signature Build (ci/cd): Directly cut regression suite runtime from 18 hours down to 25 minutes.\n\nTechnical Skills\npython, jira, jenkins, docker, ci/cd, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a QA & SDET specialist experienced in python, jira, jenkins, docker who has hands-on delivery specifically with ci/cd (cut regression suite runtime from 18 hours down to 25 m). Required bonus experience: appium, jmeter, k6.",
+    "expected_top_matches": [
+      "cand_b088"
+    ],
+    "expected_missing_skills": [
+      "appium",
+      "jmeter",
+      "k6"
+    ]
+  },
+  {
+    "id": "bench_089",
+    "candidate_id": "cand_b089",
+    "candidate_name": "Candidate 089 - QA & SDET (postman)",
+    "domain": "QA & SDET",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nQA & SDET Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, jira, jenkins services and agile sprint deliverables.\n\nProjects\n- Signature Build (postman): Directly authored Newman Postman collection assertions for REST APIs.\n\nTechnical Skills\npython, jira, jenkins, docker, postman, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a QA & SDET specialist experienced in python, jira, jenkins, docker who has hands-on delivery specifically with postman (authored Newman Postman collection assertions for REST ). Required bonus experience: appium, jmeter, k6.",
+    "expected_top_matches": [
+      "cand_b089"
+    ],
+    "expected_missing_skills": [
+      "appium",
+      "jmeter",
+      "k6"
+    ]
+  },
+  {
+    "id": "bench_090",
+    "candidate_id": "cand_b090",
+    "candidate_name": "Candidate 090 - QA & SDET (tdd)",
+    "domain": "QA & SDET",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nQA & SDET Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, jira, jenkins services and agile sprint deliverables.\n\nProjects\n- Signature Build (tdd): Directly coached product squads on TDD contract tests prior to rollout.\n\nTechnical Skills\npython, jira, jenkins, docker, tdd, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a QA & SDET specialist experienced in python, jira, jenkins, docker who has hands-on delivery specifically with tdd (coached product squads on TDD contract tests prior to r). Required bonus experience: appium, jmeter, k6.",
+    "expected_top_matches": [
+      "cand_b090"
+    ],
+    "expected_missing_skills": [
+      "appium",
+      "jmeter",
+      "k6"
+    ]
+  },
+  {
+    "id": "bench_091",
+    "candidate_id": "cand_b091",
+    "candidate_name": "Candidate 091 - Data Science (scikit-learn)",
+    "domain": "Data Science",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Science Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pandas, numpy services and agile sprint deliverables.\n\nProjects\n- Signature Build (scikit-learn): Directly trained gradient-boosted churn models in Scikit-learn (0.89 AUC).\n\nTechnical Skills\npython, pandas, numpy, scikit-learn, sql, machine learning, scikit-learn, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Science specialist experienced in python, pandas, numpy, scikit-learn who has hands-on delivery specifically with scikit-learn (trained gradient-boosted churn models in Scikit-learn (). Required bonus experience: tableau, spark, r.",
+    "expected_top_matches": [
+      "cand_b091"
+    ],
+    "expected_missing_skills": [
+      "tableau",
+      "spark",
+      "r"
+    ]
+  },
+  {
+    "id": "bench_092",
+    "candidate_id": "cand_b092",
+    "candidate_name": "Candidate 092 - Data Science (pandas)",
+    "domain": "Data Science",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Science Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pandas, numpy services and agile sprint deliverables.\n\nProjects\n- Signature Build (pandas): Directly built vectorized Pandas feature pipelines across 40M transactions.\n\nTechnical Skills\npython, pandas, numpy, scikit-learn, sql, machine learning, pandas, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Science specialist experienced in python, pandas, numpy, scikit-learn who has hands-on delivery specifically with pandas (built vectorized Pandas feature pipelines across 40M tr). Required bonus experience: tableau, spark, r.",
+    "expected_top_matches": [
+      "cand_b092"
+    ],
+    "expected_missing_skills": [
+      "tableau",
+      "spark",
+      "r"
+    ]
+  },
+  {
+    "id": "bench_093",
+    "candidate_id": "cand_b093",
+    "candidate_name": "Candidate 093 - Data Science (numpy)",
+    "domain": "Data Science",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Science Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pandas, numpy services and agile sprint deliverables.\n\nProjects\n- Signature Build (numpy): Directly implemented NumPy Monte Carlo simulations for pricing elasticity.\n\nTechnical Skills\npython, pandas, numpy, scikit-learn, sql, machine learning, numpy, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Science specialist experienced in python, pandas, numpy, scikit-learn who has hands-on delivery specifically with numpy (implemented NumPy Monte Carlo simulations for pricing e). Required bonus experience: tableau, spark, r.",
+    "expected_top_matches": [
+      "cand_b093"
+    ],
+    "expected_missing_skills": [
+      "tableau",
+      "spark",
+      "r"
+    ]
+  },
+  {
+    "id": "bench_094",
+    "candidate_id": "cand_b094",
+    "candidate_name": "Candidate 094 - Data Science (sql)",
+    "domain": "Data Science",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Science Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pandas, numpy services and agile sprint deliverables.\n\nProjects\n- Signature Build (sql): Directly wrote cohort retention SQL queries feeding weekly experiment reviews.\n\nTechnical Skills\npython, pandas, numpy, scikit-learn, sql, machine learning, sql, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Science specialist experienced in python, pandas, numpy, scikit-learn who has hands-on delivery specifically with sql (wrote cohort retention SQL queries feeding weekly exper). Required bonus experience: tableau, spark, r.",
+    "expected_top_matches": [
+      "cand_b094"
+    ],
+    "expected_missing_skills": [
+      "tableau",
+      "spark",
+      "r"
+    ]
+  },
+  {
+    "id": "bench_095",
+    "candidate_id": "cand_b095",
+    "candidate_name": "Candidate 095 - Data Science (machine learning)",
+    "domain": "Data Science",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Science Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pandas, numpy services and agile sprint deliverables.\n\nProjects\n- Signature Build (machine learning): Directly deployed calibrated machine learning propensity models in production.\n\nTechnical Skills\npython, pandas, numpy, scikit-learn, sql, machine learning, machine learning, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Science specialist experienced in python, pandas, numpy, scikit-learn who has hands-on delivery specifically with machine learning (deployed calibrated machine learning propensity models ). Required bonus experience: tableau, spark, r.",
+    "expected_top_matches": [
+      "cand_b095"
+    ],
+    "expected_missing_skills": [
+      "tableau",
+      "spark",
+      "r"
+    ]
+  },
+  {
+    "id": "bench_096",
+    "candidate_id": "cand_b096",
+    "candidate_name": "Candidate 096 - Data Science (matplotlib)",
+    "domain": "Data Science",
+    "resume": "Summary\nResults-driven engineering professional with 3 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Science Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pandas, numpy services and agile sprint deliverables.\n\nProjects\n- Signature Build (matplotlib): Directly delivered Matplotlib and Seaborn residual diagnostics for stakeholders.\n\nTechnical Skills\npython, pandas, numpy, scikit-learn, sql, machine learning, matplotlib, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Science specialist experienced in python, pandas, numpy, scikit-learn who has hands-on delivery specifically with matplotlib (delivered Matplotlib and Seaborn residual diagnostics f). Required bonus experience: tableau, spark, r.",
+    "expected_top_matches": [
+      "cand_b096"
+    ],
+    "expected_missing_skills": [
+      "tableau",
+      "spark",
+      "r"
+    ]
+  },
+  {
+    "id": "bench_097",
+    "candidate_id": "cand_b097",
+    "candidate_name": "Candidate 097 - Data Science (seaborn)",
+    "domain": "Data Science",
+    "resume": "Summary\nResults-driven engineering professional with 4 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Science Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pandas, numpy services and agile sprint deliverables.\n\nProjects\n- Signature Build (seaborn): Directly visualized multi-segment A/B test lift distributions with Seaborn.\n\nTechnical Skills\npython, pandas, numpy, scikit-learn, sql, machine learning, seaborn, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Science specialist experienced in python, pandas, numpy, scikit-learn who has hands-on delivery specifically with seaborn (visualized multi-segment A/B test lift distributions wi). Required bonus experience: tableau, spark, r.",
+    "expected_top_matches": [
+      "cand_b097"
+    ],
+    "expected_missing_skills": [
+      "tableau",
+      "spark",
+      "r"
+    ]
+  },
+  {
+    "id": "bench_098",
+    "candidate_id": "cand_b098",
+    "candidate_name": "Candidate 098 - Data Science (python)",
+    "domain": "Data Science",
+    "resume": "Summary\nResults-driven engineering professional with 5 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Science Engineer | 2022 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pandas, numpy services and agile sprint deliverables.\n\nProjects\n- Signature Build (python): Directly packaged reusable Python scoring pipelines with schema checks.\n\nTechnical Skills\npython, pandas, numpy, scikit-learn, sql, machine learning, python, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Science specialist experienced in python, pandas, numpy, scikit-learn who has hands-on delivery specifically with python (packaged reusable Python scoring pipelines with schema ). Required bonus experience: tableau, spark, r.",
+    "expected_top_matches": [
+      "cand_b098"
+    ],
+    "expected_missing_skills": [
+      "tableau",
+      "spark",
+      "r"
+    ]
+  },
+  {
+    "id": "bench_099",
+    "candidate_id": "cand_b099",
+    "candidate_name": "Candidate 099 - Data Science (experimentation)",
+    "domain": "Data Science",
+    "resume": "Summary\nResults-driven engineering professional with 6 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Science Engineer | 2023 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pandas, numpy services and agile sprint deliverables.\n\nProjects\n- Signature Build (experimentation): Directly designed stratified A/B power tests for checkout pricing changes.\n\nTechnical Skills\npython, pandas, numpy, scikit-learn, sql, machine learning, experimentation, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Science specialist experienced in python, pandas, numpy, scikit-learn who has hands-on delivery specifically with experimentation (designed stratified A/B power tests for checkout pricin). Required bonus experience: tableau, spark, r.",
+    "expected_top_matches": [
+      "cand_b099"
+    ],
+    "expected_missing_skills": [
+      "tableau",
+      "spark",
+      "r"
+    ]
+  },
+  {
+    "id": "bench_100",
+    "candidate_id": "cand_b100",
+    "candidate_name": "Candidate 100 - Data Science (nlp)",
+    "domain": "Data Science",
+    "resume": "Summary\nResults-driven engineering professional with 7 years building reliable enterprise platforms, collaborating across agile product teams, writing documentation, and mentoring junior teammates.\n\nLeadership\nLed sprint retrospectives, architecture design reviews, stakeholder updates, and quarterly roadmap planning while maintaining high engineering standards across distributed teams.\n\nExperience\nData Science Engineer | 2021 - Present\n- Owned end-to-end delivery, code reviews, monitoring, and production incident response.\n- Collaborated on core python, pandas, numpy services and agile sprint deliverables.\n\nProjects\n- Signature Build (nlp): Directly clustered customer support tickets via Python embeddings and HDBSCAN.\n\nTechnical Skills\npython, pandas, numpy, scikit-learn, sql, machine learning, nlp, git, agile\n\nEducation\nB.Tech in Computer Science and Engineering\n",
+    "job_description": "Hiring a Data Science specialist experienced in python, pandas, numpy, scikit-learn who has hands-on delivery specifically with nlp (clustered customer support tickets via Python embedding). Required bonus experience: tableau, spark, r.",
+    "expected_top_matches": [
+      "cand_b100"
+    ],
+    "expected_missing_skills": [
+      "tableau",
+      "spark",
+      "r"
+    ]
+  }
+]
